@@ -16,6 +16,15 @@
 - Dùng phím **←** để quay lại trang trước.
 - Trên thiết bị cảm ứng, có thể vuốt để chuyển trang nếu trình duyệt hỗ trợ thao tác này.
 - Dùng các chấm điều hướng hoặc thanh tiến trình trên màn hình để theo dõi vị trí hiện tại trong bài.
+- Chọn nút **▶ Tự động** để bật chế độ trình chiếu tự động. Mỗi trang sẽ được hiển thị khoảng **6 giây** trước khi chuyển sang trang kế tiếp.
+- Khi chế độ tự động đang chạy, chọn **Ⅱ Tạm dừng** để dừng lại.
+- Chế độ tự động sẽ kết thúc khi đến trang cuối. Nếu người trình bày tự chuyển trang bằng nút điều hướng, bàn phím hoặc thao tác vuốt, chế độ tự động sẽ tự tắt để người trình bày chủ động điều khiển.
+
+## Âm thanh nền
+
+- Có thể bật hoặc tắt nhạc nền bằng nút điều khiển âm thanh trên trang web.
+- Trình duyệt có thể yêu cầu người dùng nhấn nút phát trước khi cho phép phát âm thanh.
+- Nên kiểm tra âm lượng trước khi bắt đầu thuyết trình.
 
 ## Nội dung chính
 
@@ -27,6 +36,7 @@ Bài thuyết trình gồm 13 trang, giới thiệu về núi lửa và hiện t
 2. Dùng chế độ toàn màn hình để nội dung dễ quan sát hơn.
 3. Nếu hiệu ứng chuyển động gây khó chịu hoặc thiết bị hoạt động chậm, hãy thử trình duyệt khác hoặc tắt bớt các ứng dụng đang chạy.
 4. Kiểm tra kết nối Internet trước khi trình chiếu để trang web và các tài nguyên bên ngoài tải đầy đủ.
+5. Nếu muốn tự thuyết trình theo tốc độ riêng, hãy tắt chế độ tự động và chuyển trang thủ công.
 
 ## Tài liệu tham khảo
 

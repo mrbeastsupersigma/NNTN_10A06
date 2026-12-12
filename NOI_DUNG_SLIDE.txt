@@ -1,0 +1,274 @@
+NÚI LỬA PHUN TRÀO — KHI TRÁI ĐẤT THỨC GIẤC
+BẢN GHI VĂN BẢN TOÀN BỘ NỘI DUNG WEBSITE TRÌNH CHIẾU
+Repository: mrbeastsupersigma/NNTN_10A06
+Nguồn nội dung: index.html trên nhánh main
+Ghi chú: Tệp này chỉ lưu phần nội dung chữ của 13 slide; không chứa mã HTML/CSS/JavaScript, hoạt ảnh hoặc bố cục giao diện.
+
+============================================================
+SLIDE 01 — MỞ ĐẦU
+============================================================
+
+KHÁM PHÁ HIỆN TƯỢNG TỰ NHIÊN
+
+NÚI LỬA PHUN TRÀO
+
+Khi lòng đất giải phóng năng lượng — sức mạnh hủy diệt, dấu hiệu cảnh báo và những giá trị được tái sinh.
+
+Chú thích hình tương tác: Nhấp / chạm vào núi lửa để tăng cường phun trào.
+
+Nhãn:
+- Khoa học Trái Đất
+- 13 trang trình chiếu
+- Dùng phím mũi tên trái/phải để điều khiển
+
+============================================================
+SLIDE 02 — BỨC TRANH TỔNG QUAN
+============================================================
+
+MỘT HIỆN TƯỢNG — NHIỀU MẶT ĐỐI LẬP
+
+01. NĂNG LƯỢNG
+Nhiệt bên trong Trái Đất làm đá nóng chảy, tạo magma và áp suất.
+
+02. NGUY HIỂM
+Dung nham, tro bụi, dòng mật vụ và khí độc có thể đe dọa cộng đồng.
+
+03. TÁI SINH
+Đá núi lửa phong hóa tạo đất màu mỡ; nhiệt lòng đất có thể thành nguồn năng lượng.
+
+Câu hỏi xuyên suốt: Vì sao núi lửa phun trào, làm sao nhận biết và chúng ta cần làm gì?
+
+============================================================
+SLIDE 03 — BẢN CHẤT VÀ NGUYÊN NHÂN
+============================================================
+
+ĐIỀU GÌ ĐANG DIỄN RA DƯỚI CHÂN TA?
+
+1. NHIỆT VÀ ĐÁ NÓNG CHẢY
+Nhiệt độ cao, giảm áp suất hoặc nước bổ sung vào đá có thể làm một phần đá trong lớp phủ/vỏ Trái Đất nóng chảy.
+
+2. MAGMA TÍCH TỤ
+Magma — đá nóng chảy chứa tinh thể và khí — có thể tập trung trong các buồng magma.
+
+3. ÁP SUẤT TĂNG
+Khí hòa tan tách thành bọt khi magma đi lên; áp suất và lực nổi thúc đẩy magma tiến về mặt đất.
+
+4. PHUN TRÀO
+Khi áp suất vượt sức kháng của đá phủ, magma, khí và vật liệu núi lửa thoát ra ngoài.
+
+Hình minh họa: Núi lửa đang phun trào.
+Nguồn hình: Wikimedia Commons.
+Liên kết: https://commons.wikimedia.org/wiki/Special:FilePath/Volcano_eruption.jpg
+
+============================================================
+SLIDE 04 — VÌ SAO NÚI LỬA PHUN TRÀO?
+============================================================
+
+BA YẾU TỐ THÚC ĐẨY MAGMA ĐI LÊN
+
+A. LỰC NỔI
+Magma thường nhẹ hơn đá rắn xung quanh nên có xu hướng dâng lên qua các khe nứt.
+
+B. KHÍ HÒA TAN
+Hơi nước, CO₂ và SO₂ có thể tạo bọt khi áp suất giảm, làm magma giãn nở và tăng khả năng nổ.
+
+C. KIẾN TẠO MẢNG
+Núi lửa phổ biến ở ranh giới mảng: nơi mảng hút chìm, tách giãn và tại một số điểm nóng.
+
+LƯU Ý: KHÔNG PHẢI LÚC NÀO CŨNG PHUN
+Magma có thể nguội và đông đặc dưới lòng đất. Mỗi hệ thống núi lửa có cơ chế riêng.
+
+============================================================
+SLIDE 05 — HAI KIỂU PHUN TRÀO
+============================================================
+
+ÊM DỊU HAY BÙNG NỔ?
+
+PHUN TRÀO TƯƠNG ĐỐI ÊM — DUNG NHAM CHẢY
+Thường liên quan magma bazan loãng, ít nhớt và khí dễ thoát. Dung nham tràn theo sườn, phá hủy nhà cửa và đường sá nhưng thường di chuyển chậm hơn dòng mật vụ.
+
+Từ khóa: dòng chảy · tràn lan · nhiệt cao.
+
+PHUN TRÀO NỔ DỮ DỘI — TRO BỤI VÀ CỘT PHUN
+Magma nhớt giữ khí, áp suất tăng rồi giải phóng đột ngột. Tro, đá vụn và dòng mật vụ nóng có thể lan nhanh trên diện rộng.
+
+Từ khóa: áp suất · tro bụi · dòng mật vụ.
+
+Mức độ nguy hiểm không chỉ phụ thuộc vào kiểu phun trào mà còn vào địa hình, lượng vật liệu và khoảng cách tới khu dân cư.
+
+============================================================
+SLIDE 06 — DẤU HIỆU NHẬN BIẾT SỚM
+============================================================
+
+NÚI LỬA CÓ THỂ “BÁO TRƯỚC” ĐIỀU GÌ?
+
+ĐỘNG ĐẤT NHỎ, RUNG CHẤN
+Magma di chuyển làm đá nứt vỡ; thiết bị có thể ghi nhận các chuỗi địa chấn bất thường.
+
+BIẾN DẠNG MẶT ĐẤT
+Sườn núi hoặc miệng núi có thể phồng, nghiêng hay dịch chuyển do magma và khí tích tụ.
+
+THAY ĐỔI KHÍ VÀ NHIỆT
+Lưu lượng SO₂/CO₂, nhiệt độ, hơi nước hoặc hoạt động thủy nhiệt có thể thay đổi.
+
+Lưu ý: Không có một dấu hiệu đơn lẻ nào dự báo chắc chắn thời điểm phun trào. Cần theo dõi tổng hợp dữ liệu và cảnh báo của cơ quan chuyên môn.
+
+Hình minh họa: Núi lửa phun trào tạo cột tro lớn.
+Nguồn hình: Wikimedia Commons.
+Liên kết: https://commons.wikimedia.org/wiki/Special:FilePath/Mount_St._Helens_eruption_1980.jpg
+
+============================================================
+SLIDE 07 — HẬU QUẢ TRỰC TIẾP
+============================================================
+
+NGUY HIỂM ĐẾN TỪ NHIỀU HƯỚNG
+
+01. DÒNG MẬT VỤ
+Hỗn hợp khí nóng, tro và đá di chuyển rất nhanh; cực kỳ nguy hiểm và khó thoát nếu ở gần.
+
+02. TRO BỤI
+Gây kích ứng mắt, da, đường hô hấp; làm mái yếu sập, hỏng máy móc và giảm tầm nhìn.
+
+03. DUNG NHAM & BÙN ĐÁ
+Thiêu đốt, chôn vùi tài sản; mưa lớn có thể cuốn tro thành dòng bùn núi lửa (lahar).
+
+“Ở gần núi lửa đang hoạt động, tuân thủ sơ tán quan trọng hơn việc quan sát tận mắt.”
+
+============================================================
+SLIDE 08 — HỆ SINH THÁI, KHÍ HẬU VÀ KINH TẾ
+============================================================
+
+TÁC ĐỘNG LAN TỪ ĐỊA PHƯƠNG ĐẾN TOÀN CẦU
+
+HỆ SINH THÁI
+Thảm thực vật và nơi sống có thể bị phá hủy; sông hồ bị tro làm đục. Về lâu dài, cảnh quan mới tạo môi trường sống mới.
+
+KHÍ HẬU
+SO₂ vào tầng bình lưu có thể tạo aerosol sulfate phản xạ ánh sáng và làm mát tạm thời. CO₂ núi lửa có ảnh hưởng dài hạn nhỏ hơn nhiều so với phát thải của con người hiện nay.
+
+KINH TẾ & HẠ TẦNG
+Thiệt hại nhà cửa, nông nghiệp, giao thông, hàng không và du lịch; chi phí sơ tán và phục hồi có thể kéo dài.
+
+CỘNG ĐỒNG
+Gián đoạn học tập, việc làm, nguồn nước và sinh kế; người dễ tổn thương cần được hỗ trợ ưu tiên.
+
+============================================================
+SLIDE 09 — KỸ NĂNG ỨNG PHÓ
+============================================================
+
+CHUẨN BỊ TRƯỚC — BÌNH TĨNH KHI CÓ LỆNH
+
+01. LẬP KẾ HOẠCH
+Biết tuyến sơ tán, điểm tập kết, phương án liên lạc và nơi trú an toàn của gia đình.
+
+02. TÚI KHẨN CẤP
+Nước uống, thuốc cá nhân, giấy tờ, đèn pin, pin dự phòng, radio, kính bảo hộ và khẩu trang phù hợp.
+
+03. SƠ TÁN ĐÚNG LÚC
+Đi theo hướng dẫn chính thức, tránh thung lũng và lòng sông có nguy cơ lahar; không quay lại vùng nguy hiểm.
+
+04. TRÁNH TRO BỤI
+Ở trong nhà khi được khuyến cáo; đóng cửa, che khe thông gió và hạn chế lái xe trong điều kiện tầm nhìn kém.
+
+============================================================
+SLIDE 10 — PHÒNG ĐỘC VÀ BẢO VỆ HÔ HẤP
+============================================================
+
+BẢO VỆ ĐƯỜNG THỞ ĐÚNG CÁCH
+
+ĐEO KHẨU TRANG PHÙ HỢP
+Ưu tiên khẩu trang lọc hạt đạt chuẩn như N95/P2, đeo kín khít theo hướng dẫn nhà sản xuất. Khẩu trang vải thông thường lọc tro mịn kém hơn.
+
+BẢO VỆ MẮT VÀ DA
+Dùng kính bảo hộ kín, áo dài tay; kính áp tròng có thể gây khó chịu khi nhiều tro bụi.
+
+GIẢM TIẾP XÚC
+Ở trong nhà, đóng cửa sổ, tắt hệ thống hút gió đưa không khí ngoài vào nếu an toàn; theo dõi thông báo địa phương.
+
+SAU KHI TRO LẮNG
+Làm ẩm nhẹ tro trước khi dọn để giảm bụi, tránh làm mái quá tải và không tự dọn mái nếu có nguy cơ ngã/sập.
+
+N95 / P2 — QUAN TRỌNG NHẤT: ĐỘ KÍN KHÍT
+Khẩu trang lọc hạt không bảo vệ khỏi mọi loại khí độc. Nếu có cảnh báo khí núi lửa, hãy rời khỏi khu vực theo hướng dẫn chính thức; không tự ý dùng mặt nạ lọc khí không phù hợp.
+
+Khó thở, đau ngực hoặc triệu chứng nặng: tìm trợ giúp y tế khẩn cấp.
+
+============================================================
+SLIDE 11 — LỢI ÍCH SAU PHUN TRÀO
+============================================================
+
+TỪ TRO TÀN ĐẾN NGUỒN SỐNG MỚI
+
+ĐẤT NÚI LỬA MÀU MỠ
+Tro và đá phong hóa giải phóng khoáng chất, có thể tạo đất tốt cho cây trồng theo thời gian — nhưng đất mới không phải lúc nào cũng lập tức màu mỡ.
+
+KHOÁNG SẢN & VẬT LIỆU
+Một số vùng núi lửa gắn với mỏ kim loại, lưu huỳnh, đá xây dựng và vật liệu công nghiệp.
+
+NĂNG LƯỢNG ĐỊA NHIỆT
+Nhiệt trong lòng đất có thể được khai thác để sưởi ấm hoặc phát điện nếu điều kiện địa chất và kỹ thuật phù hợp.
+
+DU LỊCH & NGHIÊN CỨU
+Cảnh quan núi lửa thu hút du lịch, đồng thời giúp khoa học hiểu rõ hơn về hệ thống Trái Đất.
+
+Hình minh họa: Cảnh quan địa hình núi lửa.
+Nguồn hình: Wikimedia Commons.
+Liên kết: https://commons.wikimedia.org/wiki/Special:FilePath/Volcanic_landscape.jpg
+
+============================================================
+SLIDE 12 — MỘT SỐ VỤ PHUN TRÀO LỚN
+============================================================
+
+NHỮNG SỰ KIỆN ĐÃ THAY ĐỔI LỊCH SỬ
+
+79 · VESUVIUS, Ý
+Vùi lấp Pompeii và Herculaneum; cho thấy dòng vật liệu nóng và tro có thể hủy diệt các khu dân cư.
+
+1815 · TAMBORA, INDONESIA
+Một trong những vụ phun trào mạnh nhất được ghi nhận trong lịch sử; góp phần gây ra “năm không có mùa hè” 1816 qua ảnh hưởng khí hậu.
+
+1883 · KRAKATAU, INDONESIA
+Các vụ nổ lớn và sóng thần gây thương vong nghiêm trọng ở vùng lân cận.
+
+1980 · MOUNT ST. HELENS, HOA KỲ
+Sạt lở sườn núi và vụ nổ ngang phá hủy diện rộng, nhấn mạnh vai trò của giám sát và vùng cấm.
+
+1991 · PINATUBO, PHILIPPINES
+Phun trào lớn đưa SO₂ lên tầng bình lưu, góp phần làm nhiệt độ trung bình toàn cầu giảm tạm thời.
+
+Bài học chung: Giám sát khoa học, truyền tin rõ ràng và sơ tán kịp thời giúp giảm rủi ro.
+
+============================================================
+SLIDE 13 — NGUỒN THAM KHẢO VÀ KẾT THÚC
+============================================================
+
+HIỂU ĐÚNG ĐỂ SỐNG AN TOÀN
+
+Núi lửa vừa là một quá trình tự nhiên mạnh mẽ, vừa nhắc chúng ta về tầm quan trọng của khoa học và sự chuẩn bị.
+
+NGUỒN HÌNH ẢNH MINH HỌA
+Wikimedia Commons:
+- Volcano eruption: https://commons.wikimedia.org/wiki/Special:FilePath/Volcano_eruption.jpg
+- Mount St. Helens (1980): https://commons.wikimedia.org/wiki/Special:FilePath/Mount_St._Helens_eruption_1980.jpg
+- Volcanic landscape: https://commons.wikimedia.org/wiki/Special:FilePath/Volcanic_landscape.jpg
+Liên kết có thể chuyển hướng tới trang tệp gốc.
+
+NGUỒN KIẾN THỨC NÚI LỬA
+U.S. Geological Survey — Volcano Hazards Program:
+https://www.usgs.gov/programs/VHP
+
+TRO NÚI LỬA VÀ SỨC KHỎE
+U.S. CDC — Volcanic Ash:
+https://www.cdc.gov/volcanoes/about/volcanic-ash.html
+
+GIÁM SÁT VÀ ỨNG PHÓ
+Ready.gov — Volcanoes:
+https://www.ready.gov/volcanoes
+
+Lưu ý: Kiểm tra cảnh báo từ cơ quan ứng phó khẩn cấp và đài quan sát núi lửa tại địa phương; nội dung này phục vụ học tập, không thay thế hướng dẫn khẩn cấp.
+
+CẢM ƠN ĐÃ LẮNG NGHE
+
+============================================================
+KẾT THÚC TỆP
+============================================================
